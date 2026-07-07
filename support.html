@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — FTC Calculator</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #0D1117;
+    color: #e6edf3;
+    min-height: 100vh;
+    padding: 60px 24px 80px;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .card {
+    background: #161B22;
+    border: 1px solid #21262D;
+    border-radius: 20px;
+    padding: 36px;
+    margin-bottom: 20px;
+  }
+  .icon { font-size: 44px; margin-bottom: 16px; text-align: center; }
+  h1 {
+    font-size: 26px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 6px;
+  }
+  .subtitle {
+    font-size: 14px;
+    color: #8b949e;
+    text-align: center;
+    margin-bottom: 28px;
+    line-height: 1.6;
+  }
+  .label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #484f58;
+    font-family: monospace;
+    margin-bottom: 14px;
+  }
+  .email-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, #00C896, #0091FF);
+    color: #0D1117;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 15px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 6px 24px rgba(0, 200, 150, 0.25);
+    margin-bottom: 10px;
+  }
+  .response-note {
+    font-size: 12px;
+    color: #484f58;
+    text-align: center;
+  }
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #e6edf3;
+  }
+  .faq-item { margin-bottom: 24px; }
+  .faq-item:last-child { margin-bottom: 0; }
+  .faq-q {
+    font-size: 15px;
+    font-weight: 700;
+    color: #00C896;
+    margin-bottom: 6px;
+  }
+  .faq-a {
+    font-size: 14px;
+    color: #8b949e;
+    line-height: 1.7;
+  }
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #484f58;
+    line-height: 1.7;
+    margin-top: 8px;
+  }
+  a { color: #00C896; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <div class="icon">📊</div>
+    <h1>FTC Calculator Support</h1>
+    <p class="subtitle">Get help with the FTC Calculator app — a position sizing tool for indices CFD traders.</p>
+    <div class="label">Contact Support</div>
+    <a class="email-btn" href="mailto:george@toskovcapital.com?subject=FTC%20Calculator%20Support">📧 Email Support</a>
+    <p class="response-note">george@toskovcapital.com · We typically respond within 24 hours</p>
+  </div>
+
+  <div class="card">
+    <div class="label">Frequently Asked Questions</div>
+
+    <div class="faq-item">
+      <div class="faq-q">How is my lot size calculated?</div>
+      <div class="faq-a">The app uses the formula: Lots = Risk Amount ÷ (Stop Loss Points × Point Value Per Lot). Your risk amount is your account balance multiplied by your chosen risk percentage. FX conversion is applied automatically when your account currency differs from the instrument's profit currency.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Which instruments are supported?</div>
+      <div class="faq-a">NAS100 (Nasdaq 100), SPX500 (S&P 500), and GER40 (DAX 40). Each uses standard MT5 CFD contract specifications with a contract size of 1 and minimum volume of 0.01 lots.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">My broker uses a different contract size. What do I do?</div>
+      <div class="faq-a">Open the Contract Specifications card at the bottom of the calculator and enable "Override contract size". You can find your broker's contract size in MT5 by right-clicking the symbol → Specification → Contract size.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Why does the entry price differ slightly from my broker?</div>
+      <div class="faq-a">Live prices are fetched from public market data feeds which may differ slightly from your broker's CFD quotes, especially outside official exchange hours. You can always type your exact entry price manually — the calculation updates instantly.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">How do account profiles work?</div>
+      <div class="faq-a">Tap the profile bar at the top of the calculator to create and switch between multiple accounts — for example a prop firm challenge and a personal account. Each profile stores its own balance, currency, and default instrument. All data is saved locally on your device.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Is my data private?</div>
+      <div class="faq-a">Yes. The app collects no personal data whatsoever. Everything you enter stays on your device. See our <a href="https://gtoskov-dev.github.io/ftc-privacy-policy">Privacy Policy</a> for full details.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">I found a bug or have a feature request.</div>
+      <div class="faq-a">Email us at <a href="mailto:george@toskovcapital.com">george@toskovcapital.com</a> with a description and a screenshot if possible. Bug reports are usually fixed in the next update.</div>
+    </div>
+  </div>
+
+  <p class="footer">
+    FTC Calculator · Built by Georgi Toskov · © 2026<br>
+    This app is a calculation tool only and does not provide financial advice.
+  </p>
+
+</div>
+</body>
+</html>
